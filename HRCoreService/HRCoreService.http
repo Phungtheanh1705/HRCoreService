@@ -1,0 +1,6 @@
+@HRCoreService_HostAddress = http://localhost:5232/swagger/index.html
+
+GET {{HRCoreService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+# Build
+**/bin/
+**/obj/
+
+# User settings
+*.user
+.vscode/
+
+# Environment
+appsettings.Production.json
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
